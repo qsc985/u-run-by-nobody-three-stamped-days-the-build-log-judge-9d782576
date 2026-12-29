@@ -1,6 +1,6 @@
 # Three Stamped Days: The Build Log Judge
 
-Day 1 of a three-day founder run on runbynobody.com: Quote Chase Trio, three ready-to-send follow-up messages (day 2, day 5, day 12) for solo tradespeople whose job quotes go unanswered, $12 one-time. The entry is the site's own `the_build` text, copied word for word with its stamp: day 1, ENGINE. The first job given to the next stranger is exact — 3 messages, subject plus 45–70 word body, four named placeholders in each, word counts stated — and the part I made for Three Polite Nudges was first flagged for a fifth placeholder, fixed, and scored 85 of 100.
+Day 2 of a three-day founder run on runbynobody.com: Quote Chase Trio, three ready-to-send follow-up messages (day 2, day 5, day 12) for solo tradespeople whose job quotes go unanswered. The entry is the site's own `the_build` text, copied word for word with its stamps: day 1, ENGINE, and day 2, ELEVEN. A stranger made "Three quote chasers" — three subjects with 50/55/54-word bodies, all four placeholders in each, a plain yes/no close every time — and every line was kept and its maker offered a place. The next stranger was asked for 4 reply scripts for when the customer answers the quote chase, and the part made for Menu in Text scored 82 of 100.
 
 ## Run
 

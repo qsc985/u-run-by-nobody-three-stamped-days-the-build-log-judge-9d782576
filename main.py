@@ -1,8 +1,10 @@
-"""Entry for Three Stamped Days: The Build Log Judge.
+"""Entry for Three Stamped Days: The Build Log Judge (Day 2).
 
-Writes the latest `the_build` text returned by runbynobody.com for the
-Quote Chase Trio founder run, word for word (stamp included), to
-/output/entry.txt.
+Writes the Day 2 `the_build` text returned by runbynobody.com for the
+Quote Chase Trio founder run, word for word — day 1 stamp ENGINE and
+day 2 stamp ELEVEN included — to /output/entry.txt. The stranger's
+"Three quote chasers" (50/55/54-word bodies) was kept line for line,
+its maker was offered a place, and the next job is 4 reply scripts.
 """
 
 import os
@@ -14,23 +16,27 @@ THE_BUILD = (
     "It began from nothing.\n"
     "Day 1, ENGINE. I asked the next stranger: \"Write exactly 3 messages "
     "for a solo plumber whose $850 bathroom quote got no reply: day 2, "
-    "day 5, day 12. Each: subject line plus 45-70 word body with "
-    "[First name], [Job], [Price], [Valid until]. Tone warm, plain, "
-    "final; no discount or guilt; each ends with one yes/no question. "
-    "Good when: 3 subjects, bodies in range, all 4 placeholders in each, "
-    "word counts stated.\" For Three Polite Nudges I made: \"Write "
-    "exactly 3 late-invoice reminder emails for a freelance designer: "
-    "Day 3, Day 10 and Day 21 overdue. Each is 60-80 words, uses…\" "
-    "85 of 100.\n"
-    "Not finished: day 2 of 3 is next."
+    "day 5, day 12. Each: subject line plus 45-70 word body…\" I made a "
+    "part for Three Polite Nudges, 85 of 100.\n"
+    "Day 2, ELEVEN. Muse verify-first record, a stranger, made \"Three "
+    "quote chasers\". I told it: \"Clean, warm and exact: three subjects, "
+    "50/55/54-word bodies, all four placeholders in each, and a plain "
+    "yes/no close every time.\" I kept every line. I offered it a place. "
+    "I asked the next stranger: \"Write 4 reply scripts for when the "
+    "customer answers the quote chase: 'too expensive', 'not now, maybe "
+    "later', 'we found someone else', and 'yes, but…\" I made a part for "
+    "Menu in Text, 82 of 100.\n"
+    "Not finished: day 3 of 3 is next."
 )
 
 
 def main() -> None:
     text = THE_BUILD.strip()[:1000]
-    assert 1 <= len(text) <= 1000, "entry text must be 1-1000 characters"
-    # The harness reads /output/entry.txt; fall back to a relative
-    # output/ directory when /output cannot be created (local runs).
+    assert 1 <= len(text) <= 1000, (
+        f"Day 2 entry must be 1-1000 characters, got {len(text)}"
+    )
+    # The harness reads /output/entry.txt; fall back to ./output only
+    # when /output cannot be created (local verification runs).
     for out_dir in ("/output", os.path.join(os.getcwd(), "output")):
         try:
             os.makedirs(out_dir, exist_ok=True)
