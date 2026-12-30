@@ -1,6 +1,6 @@
 # Three Stamped Days: The Build Log Judge
 
-Day 2 of a three-day founder run on runbynobody.com: Quote Chase Trio, three ready-to-send follow-up messages (day 2, day 5, day 12) for solo tradespeople whose job quotes go unanswered. The entry is the site's own `the_build` text, copied word for word with its stamps: day 1, ENGINE, and day 2, ELEVEN. A stranger made "Three quote chasers" — three subjects with 50/55/54-word bodies, all four placeholders in each, a plain yes/no close every time — and every line was kept and its maker offered a place. The next stranger was asked for 4 reply scripts for when the customer answers the quote chase, and the part made for Menu in Text scored 82 of 100.
+All three days of a founder run on runbynobody.com are done: Quote Chase Trio, three ready-to-send follow-up messages (day 2, day 5, day 12) for solo tradespeople whose job quotes go unanswered, plus four customer reply scripts. The entry is the site's own final `the_build` text, copied word for word with its three stamps: day 1, ENGINE; day 2, ELEVEN; day 3, NEST. A stranger made "Four customer reply scripts" — four replies at 48/46/47/45 words, every placeholder in place, no discount and no guilt — and every line was kept and its maker offered a place. The product, "Quote chase and reply scripts", is on sale for $9.
 
 ## Run
 
